@@ -1,0 +1,410 @@
+<!DOCTYPE html>
+<html lang="pt">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Política de Privacidade & Cookies — Minuto Verde</title>
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;700;900&family=Plus+Jakarta+Sans:wght@300;400;500;600&display=swap" rel="stylesheet">
+<style>
+*{margin:0;padding:0;box-sizing:border-box}
+:root{--gd:#0d2e0f;--gm:#1a5c1e;--gl:#2e9e35;--gbright:#4ecb57;--gpale:#e8f5e9;--gfade:#f1faf2;--text:#0d2e0f;--muted:#4a6b4d}
+body{font-family:'Plus Jakarta Sans',sans-serif;background:#fff;color:var(--text);overflow-x:hidden}
+nav{background:var(--gd);height:66px;display:flex;align-items:center;justify-content:space-between;padding:0 2.5rem;position:sticky;top:0;z-index:200;border-bottom:1px solid rgba(78,203,87,.15)}
+.nav-logo{display:flex;align-items:center;gap:10px}
+.logo-text .sub{color:#aaa;font-weight:300;font-size:.75rem;display:block;letter-spacing:2px;text-transform:uppercase}
+.logo-text .name{color:var(--gbright);font-size:1.05rem;font-weight:600}
+.nav-links{display:flex;gap:1.75rem;align-items:center}
+.nav-links a{color:rgba(232,245,233,.65);text-decoration:none;font-size:.85rem;transition:color .2s}
+.nav-links a:hover{color:var(--gbright)}
+.nav-cta{background:var(--gl);color:#fff!important;padding:8px 20px;border-radius:999px;font-weight:500!important;font-size:.85rem!important}
+
+/* HERO */
+.page-hero{background:var(--gd);padding:4rem 3rem 3rem;position:relative;overflow:hidden}
+.page-hero::before{content:'';position:absolute;right:-80px;top:-80px;width:350px;height:350px;border-radius:50%;background:radial-gradient(circle,rgba(78,203,87,.07) 0%,transparent 70%)}
+.hero-tag{display:inline-flex;align-items:center;gap:6px;background:rgba(78,203,87,.12);border:1px solid rgba(78,203,87,.25);color:var(--gbright);padding:5px 14px;border-radius:999px;font-size:.72rem;font-weight:500;letter-spacing:1.5px;text-transform:uppercase;margin-bottom:1.25rem}
+.page-hero h1{font-family:'Playfair Display',serif;font-size:2.4rem;font-weight:900;color:#fff;line-height:1.15;margin-bottom:.75rem}
+.page-hero h1 em{color:var(--gbright);font-style:normal}
+.page-hero p{color:rgba(232,245,233,.6);font-size:.9rem;line-height:1.75;font-weight:300;max-width:500px}
+.page-hero .update{display:inline-block;margin-top:1rem;background:rgba(78,203,87,.1);border:1px solid rgba(78,203,87,.2);color:rgba(232,245,233,.6);padding:4px 12px;border-radius:999px;font-size:.72rem}
+
+/* LAYOUT */
+.layout{display:grid;grid-template-columns:260px 1fr;gap:0;max-width:1100px;margin:3rem auto;padding:0 2rem}
+
+/* SIDEBAR TOC */
+.toc{position:sticky;top:90px;height:fit-content;background:var(--gfade);border-radius:16px;padding:1.5rem;border:1px solid rgba(46,158,53,.1)}
+.toc-title{font-size:.72rem;font-weight:600;letter-spacing:2px;text-transform:uppercase;color:var(--gl);margin-bottom:1rem}
+.toc a{display:block;font-size:.8rem;color:var(--muted);text-decoration:none;padding:5px 0 5px 12px;border-left:2px solid transparent;transition:all .2s;line-height:1.4}
+.toc a:hover,.toc a.active{color:var(--gm);border-left-color:var(--gbright);padding-left:14px}
+
+/* CONTENT */
+.content{padding:0 0 0 3rem}
+.section{margin-bottom:3rem;scroll-margin-top:90px}
+.section h2{font-family:'Playfair Display',serif;font-size:1.5rem;font-weight:700;color:var(--gd);margin-bottom:1rem;padding-bottom:.75rem;border-bottom:1px solid rgba(46,158,53,.1);display:flex;align-items:center;gap:10px}
+.section h2 .icon{font-size:1.2rem}
+.section h3{font-size:1rem;font-weight:600;color:var(--gd);margin:1.25rem 0 .5rem}
+.section p{font-size:.875rem;color:var(--muted);line-height:1.8;margin-bottom:.85rem;font-weight:300}
+.section p strong{color:var(--gd);font-weight:500}
+.section ul{list-style:none;margin:.5rem 0 1rem;display:flex;flex-direction:column;gap:.4rem}
+.section ul li{font-size:.875rem;color:var(--muted);line-height:1.7;padding-left:1.25rem;position:relative;font-weight:300}
+.section ul li::before{content:'✓';position:absolute;left:0;color:var(--gbright);font-size:.8rem;font-weight:600}
+
+/* HIGHLIGHT BOX */
+.highlight{background:var(--gpale);border:1px solid rgba(46,158,53,.2);border-radius:14px;padding:1.25rem 1.5rem;margin:1.25rem 0}
+.highlight p{margin:0;font-size:.85rem}
+.highlight.warning{background:#fff8e1;border-color:rgba(234,179,8,.3)}
+.highlight.warning p{color:#7a5a1a}
+.highlight.info{background:rgba(14,165,233,.06);border-color:rgba(14,165,233,.2)}
+.highlight.info p{color:#0369a1}
+
+/* COOKIE TABLE */
+.cookie-table{width:100%;border-collapse:collapse;margin:1.25rem 0;font-size:.82rem}
+.cookie-table th{background:var(--gd);color:var(--gbright);padding:10px 14px;text-align:left;font-weight:500;font-size:.75rem;letter-spacing:.5px}
+.cookie-table th:first-child{border-radius:10px 0 0 0}
+.cookie-table th:last-child{border-radius:0 10px 0 0}
+.cookie-table td{padding:10px 14px;border-bottom:1px solid rgba(46,158,53,.08);color:var(--muted);vertical-align:top;line-height:1.55}
+.cookie-table tr:last-child td{border-bottom:none}
+.cookie-table tr:nth-child(even) td{background:var(--gfade)}
+.badge{display:inline-block;padding:2px 8px;border-radius:999px;font-size:.68rem;font-weight:600}
+.badge-req{background:rgba(239,68,68,.1);color:#b91c1c}
+.badge-opt{background:rgba(46,158,53,.1);color:var(--gm)}
+
+/* RIGHTS CARDS */
+.rights-grid{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin:1rem 0}
+.right-card{background:var(--gfade);border:1px solid rgba(46,158,53,.1);border-radius:12px;padding:1rem}
+.right-card .r-icon{font-size:1.2rem;margin-bottom:.4rem}
+.right-card .r-title{font-size:.82rem;font-weight:600;color:var(--gd);margin-bottom:.25rem}
+.right-card .r-desc{font-size:.75rem;color:var(--muted);line-height:1.55;font-weight:300}
+
+/* CONTACT BOX */
+.contact-box{background:var(--gd);border-radius:16px;padding:1.5rem;margin-top:1.5rem;display:flex;align-items:center;gap:1.25rem}
+.contact-box .cb-icon{font-size:2rem;flex-shrink:0}
+.contact-box .cb-title{font-size:.95rem;font-weight:600;color:#e8f5e9;margin-bottom:.25rem}
+.contact-box .cb-text{font-size:.8rem;color:rgba(232,245,233,.6);line-height:1.55;font-weight:300}
+.contact-box a{color:var(--gbright);text-decoration:none;font-weight:500}
+
+footer{background:var(--gd);padding:2rem 3rem;display:flex;justify-content:space-between;align-items:center;border-top:1px solid rgba(78,203,87,.08);margin-top:4rem}
+.footer-links{display:flex;gap:1.5rem}
+.footer-links a{color:rgba(232,245,233,.4);font-size:.78rem;text-decoration:none;transition:color .2s}
+.footer-links a:hover{color:var(--gbright)}
+.footer-copy{font-size:.72rem;color:rgba(232,245,233,.25)}
+
+/* COOKIE BANNER */
+.cookie-banner{position:fixed;bottom:0;left:0;right:0;background:var(--gd);border-top:1px solid rgba(78,203,87,.2);padding:1rem 2rem;display:flex;align-items:center;justify-content:space-between;gap:1.5rem;z-index:1000;transform:translateY(100%);transition:transform .4s ease;box-shadow:0 -4px 24px rgba(0,0,0,.2)}
+.cookie-banner.visible{transform:translateY(0)}
+.cookie-banner p{font-size:.82rem;color:rgba(232,245,233,.7);line-height:1.55;font-weight:300;max-width:600px}
+.cookie-banner p a{color:var(--gbright);text-decoration:none}
+.cookie-actions{display:flex;gap:10px;flex-shrink:0}
+.cb-accept{background:var(--gbright);color:var(--gd);padding:9px 20px;border-radius:999px;border:none;font-family:'Plus Jakarta Sans',sans-serif;font-weight:600;font-size:.82rem;cursor:pointer;transition:all .2s}
+.cb-accept:hover{background:#fff}
+.cb-decline{background:transparent;color:rgba(232,245,233,.6);padding:9px 16px;border-radius:999px;border:1px solid rgba(232,245,233,.2);font-family:'Plus Jakarta Sans',sans-serif;font-size:.82rem;cursor:pointer;transition:all .2s}
+.cb-decline:hover{border-color:rgba(232,245,233,.4);color:#e8f5e9}
+
+/* MOBILE */
+@media(max-width:768px){
+  nav{padding:0 1rem}
+  .nav-links{display:none}
+  .layout{grid-template-columns:1fr;padding:0 1rem;margin:1.5rem auto}
+  .toc{display:none}
+  .content{padding:0}
+  .page-hero{padding:3rem 1.5rem 2rem}
+  .page-hero h1{font-size:1.8rem}
+  .rights-grid{grid-template-columns:1fr}
+  footer{flex-direction:column;gap:1rem;padding:1.5rem;text-align:center}
+  .footer-links{flex-wrap:wrap;justify-content:center}
+  .cookie-banner{flex-direction:column;padding:1.25rem}
+  .cookie-actions{width:100%;justify-content:stretch}
+  .cb-accept,.cb-decline{flex:1;text-align:center}
+}
+@media (max-width: 640px) {
+      .hero-badge { display: none; }
+      .about-photos { grid-template-columns: 1fr; grid-template-rows: 220px 140px; }
+      .about-photo-span { grid-column: 1; }
+      .sdg-badges { grid-template-columns: repeat(2,1fr); }
+      .proj-sub-grid { flex-direction: column; }
+      .gallery-grid { grid-template-columns: 1fr 1fr; grid-template-rows: 160px 160px 160px; }
+    }
+    @media (max-width: 420px) {
+      .gallery-grid { grid-template-columns: 1fr; }
+      .g-cell { height: 200px; }
+      .section-header { flex-direction: column; align-items: flex-start; }
+    }
+</style>
+</head>
+<body>
+
+<!-- COOKIE BANNER -->
+<div class="cookie-banner" id="cookieBanner">
+  <p>🍪 Usamos cookies essenciais para o funcionamento do site e, com o seu consentimento, cookies analíticos para melhorar a experiência. Consulte a nossa <a href="privacidade.html">Política de Cookies</a>.</p>
+  <div class="cookie-actions">
+    <button class="cb-decline" onclick="dismissBanner('decline')">Apenas essenciais</button>
+    <button class="cb-accept" onclick="dismissBanner('accept')">Aceitar todos</button>
+  </div>
+</div>
+
+<nav>
+  <div class="nav-logo">
+    <svg width="34" height="34" viewBox="0 0 36 36" fill="none">
+      <path d="M18 30C18 30 4 21 4 12C4 8.13 7.13 5 11 5C13.5 5 15.7 6.3 18 8.5C20.3 6.3 22.5 5 25 5C28.87 5 32 8.13 32 12C32 21 18 30 18 30Z" fill="url(#hg)"/>
+      <defs><linearGradient id="hg" x1="4" y1="5" x2="32" y2="30" gradientUnits="userSpaceOnUse"><stop offset="0%" stop-color="#4ecb57"/><stop offset="100%" stop-color="#1a5c1e"/></linearGradient></defs>
+    </svg>
+    <div class="logo-text"><span class="sub">ONG</span><span class="name">Minuto Verde</span></div>
+  </div>
+  <div class="nav-links">
+    <a href="index.html">Início</a>
+    <a href="blog.html">Blog</a>
+    <a href="contacto.html">Contacto</a>
+    <a href="doacoes.html" class="nav-cta">Apoiar ↗</a>
+  </div>
+</nav>
+
+<section class="page-hero">
+  <span class="hero-tag">🔒 Documentos legais</span>
+  <h1>Política de <em>Privacidade</em><br>& Cookies</h1>
+  <p>A Minuto Verde respeita e protege os dados pessoais de todos os utilizadores do seu site. Esta política explica como recolhemos, usamos e protegemos as suas informações.</p>
+  <span class="update">Última actualização: 7 de Maio de 2025</span>
+</section>
+
+<div class="layout">
+  <!-- TOC -->
+  <aside class="toc">
+    <div class="toc-title">Índice</div>
+    <a href="#s1" class="active">1. Quem somos</a>
+    <a href="#s2">2. Dados recolhidos</a>
+    <a href="#s3">3. Como usamos os dados</a>
+    <a href="#s4">4. Cookies</a>
+    <a href="#s5">5. Partilha de dados</a>
+    <a href="#s6">6. Segurança</a>
+    <a href="#s7">7. Os seus direitos</a>
+    <a href="#s8">8. Retenção de dados</a>
+    <a href="#s9">9. Menores de idade</a>
+    <a href="#s10">10. Alterações</a>
+    <a href="#s11">11. Contacto</a>
+  </aside>
+
+  <!-- CONTENT -->
+  <div class="content">
+
+    <div class="section" id="s1">
+      <h2><span class="icon">🌿</span> 1. Quem Somos e Responsável pelo Tratamento</h2>
+      <p>A <strong>Minuto Verde — Organização Não Governamental</strong> (doravante "Minuto Verde", "nós" ou "nossa organização") é responsável pelo tratamento dos dados pessoais recolhidos através do website <strong>www.minutoverde.ao</strong>.</p>
+      <p>Contacto do responsável pelo tratamento de dados:<br>
+      📧 minutoverdeango@gmail.com | 📍 Luanda, Angola</p>
+      <div class="highlight info">
+        <p>ℹ️ A Minuto Verde actua em conformidade com a legislação angolana de protecção de dados e boas práticas internacionais de privacidade.</p>
+      </div>
+    </div>
+
+    <div class="section" id="s2">
+      <h2><span class="icon">📋</span> 2. Dados Pessoais que Recolhemos</h2>
+      <h3>2.1 Dados fornecidos directamente por si</h3>
+      <ul>
+        <li>Nome completo e endereço de email (formulário de contacto e newsletter)</li>
+        <li>Número de telefone (opcional, formulário de contacto)</li>
+        <li>Organização ou empresa (opcional)</li>
+        <li>Província de residência (opcional)</li>
+        <li>Dados de doação: nome, email e método de pagamento</li>
+        <li>Conteúdo das mensagens enviadas através do formulário de contacto</li>
+      </ul>
+      <h3>2.2 Dados recolhidos automaticamente</h3>
+      <ul>
+        <li>Endereço IP e localização geográfica aproximada</li>
+        <li>Tipo de navegador e sistema operativo</li>
+        <li>Páginas visitadas e tempo de permanência</li>
+        <li>Fonte de tráfego (como chegou ao nosso site)</li>
+      </ul>
+    </div>
+
+    <div class="section" id="s3">
+      <h2><span class="icon">🎯</span> 3. Como e Por Que Usamos os Seus Dados</h2>
+      <ul>
+        <li><strong>Responder às suas mensagens</strong> — base legal: execução de contrato / interesse legítimo</li>
+        <li><strong>Enviar a newsletter</strong> — base legal: consentimento explícito (pode cancelar a qualquer momento)</li>
+        <li><strong>Processar doações</strong> — base legal: execução de contrato</li>
+        <li><strong>Melhorar o nosso website</strong> — base legal: interesse legítimo (dados anonimizados)</li>
+        <li><strong>Cumprir obrigações legais</strong> — base legal: obrigação legal</li>
+      </ul>
+      <div class="highlight warning">
+        <p>⚠️ <strong>Nunca vendemos, alugamos ou partilhamos os seus dados pessoais para fins comerciais.</strong> A Minuto Verde é uma ONG sem fins lucrativos e os seus dados servem exclusivamente para os fins declarados nesta política.</p>
+      </div>
+    </div>
+
+    <div class="section" id="s4">
+      <h2><span class="icon">🍪</span> 4. Política de Cookies</h2>
+      <p>Cookies são pequenos ficheiros de texto guardados no seu dispositivo quando visita o nosso site. Utilizamos os seguintes tipos:</p>
+
+      <table class="cookie-table">
+        <thead>
+          <tr>
+            <th>Nome / Tipo</th>
+            <th>Finalidade</th>
+            <th>Duração</th>
+            <th>Tipo</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td><strong>mv_session</strong></td>
+            <td>Manter a sessão activa e preferências do utilizador</td>
+            <td>Sessão</td>
+            <td><span class="badge badge-req">Essencial</span></td>
+          </tr>
+          <tr>
+            <td><strong>mv_cookie_consent</strong></td>
+            <td>Guardar a sua escolha sobre cookies</td>
+            <td>12 meses</td>
+            <td><span class="badge badge-req">Essencial</span></td>
+          </tr>
+          <tr>
+            <td><strong>_ga, _gid</strong></td>
+            <td>Google Analytics — análise anónima de tráfego</td>
+            <td>2 anos / 24h</td>
+            <td><span class="badge badge-opt">Analítico</span></td>
+          </tr>
+          <tr>
+            <td><strong>fb_pixel</strong></td>
+            <td>Facebook — medir alcance de publicações sociais</td>
+            <td>90 dias</td>
+            <td><span class="badge badge-opt">Marketing</span></td>
+          </tr>
+          <tr>
+            <td><strong>mv_nl_dismissed</strong></td>
+            <td>Evitar mostrar pop-up de newsletter repetidamente</td>
+            <td>30 dias</td>
+            <td><span class="badge badge-opt">Funcional</span></td>
+          </tr>
+        </tbody>
+      </table>
+
+      <h3>Como gerir os seus cookies</h3>
+      <p>Pode recusar cookies não essenciais clicando em "Apenas essenciais" no banner de cookies. Pode também gerir cookies directamente nas definições do seu navegador:</p>
+      <ul>
+        <li>Chrome: Definições → Privacidade e segurança → Cookies</li>
+        <li>Firefox: Preferências → Privacidade e Segurança</li>
+        <li>Safari: Preferências → Privacidade</li>
+        <li>Edge: Definições → Privacidade, pesquisa e serviços</li>
+      </ul>
+    </div>
+
+    <div class="section" id="s5">
+      <h2><span class="icon">🤝</span> 5. Partilha de Dados com Terceiros</h2>
+      <p>Os seus dados podem ser partilhados com terceiros apenas nas seguintes circunstâncias:</p>
+      <ul>
+        <li><strong>Prestadores de serviços tecnológicos</strong> (alojamento web, email marketing) — sujeitos a contratos de confidencialidade</li>
+        <li><strong>Parceiros de processamento de pagamentos</strong> (Express, PayPal) — apenas dados necessários para a transacção</li>
+        <li><strong>Autoridades públicas</strong> — apenas quando legalmente obrigados</li>
+        <li><strong>Organizações parceiras</strong> (Angola Verde, People in Need) — apenas com o seu consentimento explícito</li>
+      </ul>
+    </div>
+
+    <div class="section" id="s6">
+      <h2><span class="icon">🔒</span> 6. Segurança dos Dados</h2>
+      <p>Implementamos medidas técnicas e organizacionais adequadas para proteger os seus dados pessoais contra acesso não autorizado, alteração, divulgação ou destruição:</p>
+      <ul>
+        <li>Transmissão de dados via protocolo HTTPS (encriptação SSL/TLS)</li>
+        <li>Acesso restrito aos dados pessoais — apenas colaboradores autorizados</li>
+        <li>Revisão periódica das práticas de segurança</li>
+        <li>Backups regulares com armazenamento seguro</li>
+      </ul>
+    </div>
+
+    <div class="section" id="s7">
+      <h2><span class="icon">⚖️</span> 7. Os Seus Direitos</h2>
+      <p>Nos termos da legislação aplicável, tem os seguintes direitos relativamente aos seus dados pessoais:</p>
+      <div class="rights-grid">
+        <div class="right-card"><div class="r-icon">👁️</div><div class="r-title">Direito de Acesso</div><div class="r-desc">Saber quais dados temos sobre si e obter uma cópia</div></div>
+        <div class="right-card"><div class="r-icon">✏️</div><div class="r-title">Direito de Rectificação</div><div class="r-desc">Corrigir dados incorrectos ou incompletos</div></div>
+        <div class="right-card"><div class="r-icon">🗑️</div><div class="r-title">Direito ao Apagamento</div><div class="r-desc">Solicitar a eliminação dos seus dados pessoais</div></div>
+        <div class="right-card"><div class="r-icon">⏸️</div><div class="r-title">Direito de Oposição</div><div class="r-desc">Opor-se ao tratamento para fins de marketing</div></div>
+        <div class="right-card"><div class="r-icon">📦</div><div class="r-title">Portabilidade</div><div class="r-desc">Receber os seus dados num formato legível por máquina</div></div>
+        <div class="right-card"><div class="r-icon">↩️</div><div class="r-title">Retirar Consentimento</div><div class="r-desc">Cancelar a newsletter ou revogar qualquer consentimento</div></div>
+      </div>
+      <p style="margin-top:1rem">Para exercer qualquer um destes direitos, contacte-nos em <strong>privacidade@minutoverde.ao</strong>. Responderemos no prazo máximo de 30 dias.</p>
+    </div>
+
+    <div class="section" id="s8">
+      <h2><span class="icon">🗓️</span> 8. Período de Retenção de Dados</h2>
+      <ul>
+        <li><strong>Mensagens de contacto:</strong> 2 anos após a última interacção</li>
+        <li><strong>Dados de newsletter:</strong> Enquanto mantiver a subscrição activa</li>
+        <li><strong>Dados de doações:</strong> 10 anos (obrigação legal contabilística)</li>
+        <li><strong>Dados analíticos:</strong> 26 meses (dados anonimizados)</li>
+        <li><strong>Dados de cookies:</strong> Conforme duração indicada na tabela acima</li>
+      </ul>
+    </div>
+
+    <div class="section" id="s9">
+      <h2><span class="icon">👶</span> 9. Menores de Idade</h2>
+      <p>O nosso website não é dirigido a menores de 16 anos e não recolhemos intencionalmente dados pessoais de crianças. Se for pai/mãe ou tutor e tiver conhecimento de que o seu filho nos forneceu dados pessoais, contacte-nos imediatamente para procedermos ao apagamento.</p>
+    </div>
+
+    <div class="section" id="s10">
+      <h2><span class="icon">🔄</span> 10. Alterações a Esta Política</h2>
+      <p>A Minuto Verde reserva-se o direito de actualizar esta política de privacidade periodicamente. Quando o fizermos, actualizaremos a data no topo desta página e, em caso de alterações significativas, notificaremos os subscritores da newsletter por email.</p>
+      <p>Recomendamos que consulte esta página regularmente. A utilização continuada do site após alterações implica a aceitação da política actualizada.</p>
+    </div>
+
+    <div class="section" id="s11">
+      <h2><span class="icon">📩</span> 11. Contacto e Reclamações</h2>
+      <p>Para questões relacionadas com privacidade, exercício de direitos ou reclamações:</p>
+      <div class="contact-box">
+        <div class="cb-icon">🌿</div>
+        <div>
+          <div class="cb-title">Responsável pela Protecção de Dados — Minuto Verde</div>
+          <div class="cb-text">
+            📧 <a href="mailto:minutoverdeango@gmail.com">minutoverdeango@gmail.com</a><br>
+            📍 Luanda, Angola<br>
+            ⏱️ Tempo de resposta: até 30 dias úteis
+          </div>
+        </div>
+      </div>
+    </div>
+
+  </div>
+</div>
+
+<footer>
+  <div style="display:flex;align-items:center;gap:10px">
+    <svg width="26" height="26" viewBox="0 0 36 36" fill="none"><path d="M18 30C18 30 4 21 4 12C4 8.13 7.13 5 11 5C13.5 5 15.7 6.3 18 8.5C20.3 6.3 22.5 5 25 5C28.87 5 32 8.13 32 12C32 21 18 30 18 30Z" fill="url(#hg2)"/><defs><linearGradient id="hg2" x1="4" y1="5" x2="32" y2="30" gradientUnits="userSpaceOnUse"><stop offset="0%" stop-color="#4ecb57"/><stop offset="100%" stop-color="#1a5c1e"/></linearGradient></defs></svg>
+    <div>
+      <div style="font-size:.9rem;font-weight:600;color:rgba(232,245,233,.85)">Minuto Verde</div>
+      <div style="font-size:.72rem;color:rgba(232,245,233,.4);margin-top:2px">Educação Ambiental · Angola</div>
+    </div>
+  </div>
+  <div class="footer-links">
+    <a href="index.html">Início</a>
+    <a href="blog.html">Blog</a>
+    <a href="contacto.html">Contacto</a>
+    <a href="privacidade.html">Privacidade</a>
+    <a href="doacoes.html">Doações</a>
+  </div>
+  <div class="footer-copy">© 2025 Minuto Verde ONG · Angola</div>
+</footer>
+
+<script>
+// Cookie banner
+window.addEventListener('load',()=>{
+  const consent=localStorage.getItem('mv_cookie_consent');
+  if(!consent){
+    setTimeout(()=>document.getElementById('cookieBanner').classList.add('visible'),800);
+  }
+});
+function dismissBanner(choice){
+  localStorage.setItem('mv_cookie_consent',choice);
+  document.getElementById('cookieBanner').classList.remove('visible');
+}
+
+// TOC active state on scroll
+const sections=document.querySelectorAll('.section');
+const tocLinks=document.querySelectorAll('.toc a');
+window.addEventListener('scroll',()=>{
+  let current='';
+  sections.forEach(s=>{
+    if(window.scrollY>=s.offsetTop-120) current='#'+s.id;
+  });
+  tocLinks.forEach(a=>{
+    a.classList.toggle('active',a.getAttribute('href')===current);
+  });
+});
+</script>
+</body>
+</html>
